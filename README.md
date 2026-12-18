@@ -38,8 +38,6 @@
   </a>
 </div>
 
-</div>
-
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.herokuapp.com?font=Barriecito&duration=3000&pause=500&color=00C853&center=true&vCenter=true&width=500&lines=🍃+THANK+YOU+FOR+VISITING+🍃" alt="Typing SVG" />
 </a>
