@@ -29,9 +29,14 @@
     <img height="50" src="https://img.icons8.com/color/96/domain.png" alt="Web StellarWA"/>
   </a>
 
+  <a href="https://social.stellarwa.xyz">
+    <img height="50" src="https://img.icons8.com/color/96/conference-call.png" alt="Red Social StellarWA"/>
+  </a>
+
   <a href="https://github.com/DevZyxlJs/AlyaBot-MD">
     <img height="50" src="https://img.icons8.com/color/96/github.png" alt="AlyaBot-MD"/>
   </a>
+</div>
 
 </div>
 
